@@ -1,11 +1,11 @@
 generator client {
   provider = "prisma-client-js"
-  previewFeatures = ["fullTextSearch", "fullTextIndex"]
 }
 
 datasource db {
-  provider      = "mysql"
+  provider      = "postgresql"
   url           = env("DATABASE_URL")
+  directUrl     = env("DIRECT_URL")
   relationMode  = "prisma"
 }
 
@@ -79,5 +79,4 @@ model Stream {
 
   @@index([userId])
   @@index([ingressId])
-  @@fulltext([name])
 }

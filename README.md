@@ -134,8 +134,9 @@ NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
 NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/
 
-# mysql db uri
-DATABASE_URL="mysql://127.0.0.1/gamehub?ssl-mode=REQUIRED"
+# neon db uri
+DATABASE_URL="postgresql://<username>:<password>@<host>:<port>/gamehub?sslmode=require"
+DIRECT_URL="postgresql://<username>:<password>@<host>:<port>/gamehub?sslmode=require"
 
 # livekit keys
 LIVEKIT_API_KEY=XXXXXXXXXXXXXXXXXXXX
@@ -164,10 +165,11 @@ NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/
 ```
 
-6. MySQL DB URI
+6. PostgreSQL DB URI
 
 ```env
-DATABASE_URL="mysql://127.0.0.1/gamehub?ssl-mode=REQUIRED"
+DATABASE_URL="postgresql://<username>:<password>@<host>:<port>/gamehub?sslmode=require"
+DIRECT_URL="postgresql://<username>:<password>@<host>:<port>/gamehub?sslmode=require"
 ```
 
 7. Livekit Keys
