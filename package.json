@@ -62,7 +62,7 @@
   },
   "dependencies": {
     "@clerk/nextjs": "^4.31.5",
-    "@clerk/themes": "^1.7.9",
+    "@clerk/themes": "^2.4.57",
     "@livekit/components-react": "^1.5.0",
     "@prisma/client": "^5.7.0",
     "@radix-ui/react-avatar": "^1.1.11",
